@@ -1,0 +1,78 @@
+{
+  "revision": "R11-open-trays-broad-walls-PROTOTYPE",
+  "ground_Y": 21.967756901865165,
+  "zc": 2.383,
+  "electronics_shift_X_mm": -8.0,
+  "stack": {
+    "L1_PCB_bottom": 24.4,
+    "L1_components_top": 46.0,
+    "L2_carrier_bottom": 68.0,
+    "L2_carrier_top": 69.6,
+    "roof_Y": 75.0,
+    "chip_direction": "down",
+    "connector_direction": "down"
+  },
+  "pcb_support": {
+    "rim_width_each_edge_mm": 1.5,
+    "frame_thickness_mm": 1.6,
+    "lower_opening_mm": [
+      70.0,
+      33.0
+    ],
+    "upper_opening_mm": [
+      67.0,
+      33.0
+    ],
+    "front_wall_lower_thickness_mm": 4.4,
+    "front_wall_upper_thickness_mm": 2.4,
+    "rear_wall_thickness_mm": 3.3,
+    "wall_window_width_mm": 27.0,
+    "upper_frame_removable": true,
+    "upper_frame_screw_centres_X_Z": [
+      [
+        -8.7,
+        -13.317
+      ],
+      [
+        -8.7,
+        18.083
+      ],
+      [
+        67.3,
+        -13.317
+      ],
+      [
+        67.3,
+        18.083
+      ]
+    ],
+    "upper_frame_fasteners": "4x M2x4 plastic-thread candidate; 1.6mm pilot / 2.2mm clearance; selection and torque pending",
+    "upper_carrier_raised_vs_R8_mm": 3.0,
+    "plug_to_PCB_transition_mm": 3.0,
+    "pin_diameter_candidate_mm": 0.64,
+    "PCB_retention": "four edge support only; actual board clips or edge fastening require measured component-free edge; no upper backside glue mounting",
+    "full_breakout_envelopes": "unmeasured; windows are provisional"
+  },
+  "release_parts": [
+    "WallCradle",
+    "UpperPCBFrame"
+  ],
+  "parts": {
+    "WallCradle": {
+      "closed": true,
+      "components": 1,
+      "nonmanifold": false,
+      "self_intersect": false,
+      "faces": 4448,
+      "volume_mm3": 5565.5310060865595
+    },
+    "UpperPCBFrame": {
+      "closed": true,
+      "components": 1,
+      "nonmanifold": false,
+      "self_intersect": false,
+      "faces": 1456,
+      "volume_mm3": 598.071506490602
+    }
+  }
+}

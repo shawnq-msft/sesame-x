@@ -1,0 +1,50 @@
+{
+  "revision": "PCB-P0",
+  "status": "architecture_only_blocked_on_requirements",
+  "manufacturing_ready": false,
+  "erc_run": false,
+  "drc_run": false,
+  "hardware_tested": false,
+  "module_proposed_not_yet_confirmed": "ESP32-S3-WROOM-1-N16R8",
+  "module_flash_MB": 16,
+  "module_psram_MB": 8,
+  "battery_connector_count_requested": 2,
+  "battery_connector_pin_count": null,
+  "battery_topology": null,
+  "battery_connector_part_number": null,
+  "battery_connector_polarity": null,
+  "servo_count": 8,
+  "servo_pwm_proposal": "MCPWM",
+  "pca9685_proposed": false,
+  "integrate": [
+    "module support and 3V3 supply",
+    "USB-C programming and ESD",
+    "BOOT and RESET",
+    "IMU",
+    "digital microphone",
+    "I2S speaker amplifier",
+    "battery protection and regulators after chemistry/topology confirmation",
+    "default-off servo power and signal isolation",
+    "eight servo connectors"
+  ],
+  "off_board": [
+    "camera sensor on selected FPC",
+    "OLED display",
+    "speaker",
+    "servos",
+    "battery"
+  ],
+  "pcb_layer_count_proposed": 4,
+  "board_outline_mm": null,
+  "gpio_map": null,
+  "native_usb_preferred_not_guaranteed_until_pin_budget": true,
+  "manufacturing_route_proposed": "Native EasyEDA Pro design if EDA-only coupon is used",
+  "blockers": [
+    "Meaning, chemistry, cell/pack configuration, voltage, capacity and protection of two battery connectors",
+    "Servo exact model, supply voltage and peak/stall current",
+    "Camera exact sensor, FPC pinout/contact direction and required power rails",
+    "OLED exact interface and supply voltage",
+    "R4 mechanical envelope and permission to alter internal frame"
+  ],
+  "retrieved_date_local": "2026-11-18"
+}

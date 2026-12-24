@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env*
+*.pem
+*.key
+*.bin
+*.zip
+build/
+dist/
+rebuilt/
+secrets.h
+sdkconfig
