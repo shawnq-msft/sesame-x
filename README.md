@@ -41,6 +41,7 @@
 - [硬件维护及升级路线](docs/service.md)：测量记录、故障定位、四脚触地和换版规则。
 - [固件目录](firmware/README.md)：候选引脚头文件、构建验收和 GitHub Release 约定。首次 `hw-` 发布只含设计资料。
 - [PCB-P0](hardware/PCB-P0/README.md)：邮票模组版的早期架构研究，独立于双排母板；无 Gerber 或贴片文件。
+- [PCB-A1](hardware/PCB-A1/README.md)：ESP32-S3R8 裸芯片四层板评审稿，使用独立引脚表和 PCA9685。禁止投板、接电池或试充，不适用 R15d 固件。
 - [贡献与重绘](CONTRIBUTING.md)：本地运行 `python3 tools/verify.py`，检查的是设计数据，不是实物。
 
 参考项目：[sesame-robot，固定研究版本](https://github.com/dorianborian/sesame-robot/tree/449ad1e237fa419f575ea1bb183716134e02310c)。未将其原厂模型或固件当作本项目发布。公开可读不代表第三方素材获重新许可。

@@ -10,3 +10,8 @@ dist/
 rebuilt/
 secrets.h
 sdkconfig
+*.kicad_prl
+*.kicad_pro.lck
+*.kicad_pcb.lck
+*.kicad_sch.lck
+*-backups/
